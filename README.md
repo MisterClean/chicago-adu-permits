@@ -6,7 +6,7 @@ Preapproval and permit issuance are separate events. A preapproval card says a b
 
 ## Start with publishing disabled
 
-Requires Rust 1.88 or later and a C compiler for bundled SQLite. CI tests stable Rust on Linux and macOS. Build the release binary away from a memory-constrained server.
+Requires Rust 1.88 or later and a C compiler for bundled SQLite. CI runs on Ubuntu 24.04 for pull requests and pushes to `main`. Build the release binary away from a memory-constrained server.
 
 ```sh
 cargo build --release --locked
