@@ -1,7 +1,7 @@
 # Native release deployment
 
-The CI workflow checks both supported development platforms, then builds Linux x86-64
-executables on Ubuntu 24.04. Only a successful push to `main` publishes a `build-<commit>`
+CI tests pull requests and pushes to `main` on Ubuntu 24.04. After tests pass on a push
+to `main`, the release job builds Linux x86-64 executables and publishes a `build-<commit>`
 release. The release contains two executables, the checked map-renderer assets, checksums, and a schema manifest. It never
 contains runtime configuration, secrets, databases, sessions, or deployment inventories.
 The Rust toolchain is pinned so lint changes cannot unexpectedly block a release.
